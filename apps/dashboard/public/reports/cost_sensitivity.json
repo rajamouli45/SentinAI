@@ -1,0 +1,219 @@
+{
+  "unit_fp_cost_inr": 150.0,
+  "total_potential_loss_inr": 11690959.06,
+  "optimal_threshold": 10,
+  "minimum_operating_cost_inr": 23361.170000000002,
+  "savings_inr": 11667597.89,
+  "threshold_curves": [
+    {
+      "threshold": 0,
+      "true_positives": 1990,
+      "false_positives": 18010,
+      "true_negatives": 0,
+      "false_negatives": 0,
+      "false_negative_loss_inr": 0.0,
+      "false_positive_expense_inr": 2701500.0,
+      "total_cost_inr": 2701500.0
+    },
+    {
+      "threshold": 5,
+      "true_positives": 1985,
+      "false_positives": 359,
+      "true_negatives": 17651,
+      "false_negatives": 5,
+      "false_negative_loss_inr": 13845.539999999999,
+      "false_positive_expense_inr": 53850.0,
+      "total_cost_inr": 67695.54
+    },
+    {
+      "threshold": 10,
+      "true_positives": 1983,
+      "false_positives": 21,
+      "true_negatives": 17989,
+      "false_negatives": 7,
+      "false_negative_loss_inr": 20211.170000000002,
+      "false_positive_expense_inr": 3150.0,
+      "total_cost_inr": 23361.170000000002
+    },
+    {
+      "threshold": 15,
+      "true_positives": 1980,
+      "false_positives": 13,
+      "true_negatives": 17997,
+      "false_negatives": 10,
+      "false_negative_loss_inr": 30028.699999999997,
+      "false_positive_expense_inr": 1950.0,
+      "total_cost_inr": 31978.699999999997
+    },
+    {
+      "threshold": 20,
+      "true_positives": 1978,
+      "false_positives": 10,
+      "true_negatives": 18000,
+      "false_negatives": 12,
+      "false_negative_loss_inr": 38283.700000000004,
+      "false_positive_expense_inr": 1500.0,
+      "total_cost_inr": 39783.700000000004
+    },
+    {
+      "threshold": 25,
+      "true_positives": 1976,
+      "false_positives": 6,
+      "true_negatives": 18004,
+      "false_negatives": 14,
+      "false_negative_loss_inr": 48044.240000000005,
+      "false_positive_expense_inr": 900.0,
+      "total_cost_inr": 48944.240000000005
+    },
+    {
+      "threshold": 30,
+      "true_positives": 1974,
+      "false_positives": 4,
+      "true_negatives": 18006,
+      "false_negatives": 16,
+      "false_negative_loss_inr": 53912.92,
+      "false_positive_expense_inr": 600.0,
+      "total_cost_inr": 54512.92
+    },
+    {
+      "threshold": 35,
+      "true_positives": 1964,
+      "false_positives": 3,
+      "true_negatives": 18007,
+      "false_negatives": 26,
+      "false_negative_loss_inr": 101603.63,
+      "false_positive_expense_inr": 450.0,
+      "total_cost_inr": 102053.63
+    },
+    {
+      "threshold": 40,
+      "true_positives": 1951,
+      "false_positives": 3,
+      "true_negatives": 18007,
+      "false_negatives": 39,
+      "false_negative_loss_inr": 165086.36000000002,
+      "false_positive_expense_inr": 450.0,
+      "total_cost_inr": 165536.36000000002
+    },
+    {
+      "threshold": 45,
+      "true_positives": 1903,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 87,
+      "false_negative_loss_inr": 467200.39999999997,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 467200.39999999997
+    },
+    {
+      "threshold": 50,
+      "true_positives": 1742,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 248,
+      "false_negative_loss_inr": 1543890.48,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 1543890.48
+    },
+    {
+      "threshold": 55,
+      "true_positives": 1668,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 322,
+      "false_negative_loss_inr": 2230430.38,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 2230430.38
+    },
+    {
+      "threshold": 60,
+      "true_positives": 1566,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 424,
+      "false_negative_loss_inr": 3153815.37,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 3153815.37
+    },
+    {
+      "threshold": 65,
+      "true_positives": 1189,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 801,
+      "false_negative_loss_inr": 6022655.5,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 6022655.5
+    },
+    {
+      "threshold": 70,
+      "true_positives": 920,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1070,
+      "false_negative_loss_inr": 7972458.32,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 7972458.32
+    },
+    {
+      "threshold": 75,
+      "true_positives": 549,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1441,
+      "false_negative_loss_inr": 9238862.93,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 9238862.93
+    },
+    {
+      "threshold": 80,
+      "true_positives": 523,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1467,
+      "false_negative_loss_inr": 9349336.78,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 9349336.78
+    },
+    {
+      "threshold": 85,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1990,
+      "false_negative_loss_inr": 11690959.06,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 11690959.06
+    },
+    {
+      "threshold": 90,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1990,
+      "false_negative_loss_inr": 11690959.06,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 11690959.06
+    },
+    {
+      "threshold": 95,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1990,
+      "false_negative_loss_inr": 11690959.06,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 11690959.06
+    },
+    {
+      "threshold": 100,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 18010,
+      "false_negatives": 1990,
+      "false_negative_loss_inr": 11690959.06,
+      "false_positive_expense_inr": 0.0,
+      "total_cost_inr": 11690959.06
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "features_keys": [
+    "amount_inr",
+    "amount_log",
+    "hour_of_day",
+    "day_of_week",
+    "cust_tx_1m",
+    "cust_tx_5m",
+    "cust_tx_1h",
+    "dev_tx_1m",
+    "dev_tx_5m",
+    "dev_tx_1h",
+    "ip_tx_1m",
+    "ip_tx_5m",
+    "ip_tx_1h",
+    "accounts_per_device_1h",
+    "accounts_per_ip_1h",
+    "cards_per_device_1h",
+    "cust_avg_amount_diff",
+    "cust_tx_interval",
+    "city_change_1h"
+  ],
+  "iforest_min_raw": 0.32569600848160707,
+  "iforest_max_raw": 0.7455459868672627,
+  "training_stats": {
+    "num_samples": 50150,
+    "num_fraud": 6690,
+    "date_trained": "2026-10-10T18:48:21.362289Z"
+  }
+}
